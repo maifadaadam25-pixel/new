@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BIRTHDAY WISH</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: "popins", sans-serif;
+                background: #f7f2f8;
+                color: #3a2d2d;
+            }
+
+
+            .hero{
+                height: 100vh;
+                background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.5)), url("images/matric.jpg") center/cover no-repeat;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color:white;
+                padding: 20px;
+            }
+
+
+            .hero h1{
+                font-size: 3rem;
+                margin-bottom: 10px;
+            }
+            .hero p{
+                font-size: 1.2rem;
+            }
+
+
+            section{
+                padding: 60px 20px;
+                max-width: 900px;
+                margin: auto;
+            }
+
+            h2{
+                text-align: center;
+                font-size: 2rem;
+                color:#b30054;
+            }
+
+            .about, .message {
+                background: white;
+                padding: 30px;
+                border-radius: 12px;
+                box-shadow: 0 4px 15px rgba(0 0,0,0.1);
+                margin-bottom: 40px;
+            }
+
+            .gallery{
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap:15px;
+
+            }
+
+            .gallery img{
+                width: 100%;
+                border-radius: 12px;
+                height: 250px;
+                object-fit: cover;
+            }
+            
+
+            footer{
+                text-align: center;
+                padding: 20px;
+                background: #b30054;
+                color: white;
+                margin-top: 40px;
+            }
+
+            @keyframes fadeIn{
+            0% {opacity: 0; transform: translateY(20px);}
+            100% {opacity: 1; transform: translateY(0);}
+            }
+             @keyframes slideUp{
+            0% {opacity: 0; transform: translateY(40px);}
+            100% {opacity: 1; transform: translateY(0);}
+            }
+             @keyframes zoomIn{
+            0% {opacity: 0; transform: scale(0.8);}
+            100% {opacity: 1; transform: scale(1);}
+            }
+            .fadeIn { animation: fadeIn 2s ease forwards;}
+            .slideUp{ animation: slideUp 1.5s ease forwards;}
+            .zoomIn { animation: zoomIn 1.8s ease forwards;}
+        </style>
+    </head>
+    <body>
+        <div class="hero fadeIn">
+            <div>
+                <h1>HAPPY BIRTHDAY.</h1>
+                <p><b>DR HAFSAT HAMISU IBRAHIM</p>
+            </div>
+        </div>
+
+
+        <section>
+            <h2><b>A MESSAGE FROM MY HEART</h2>
+            <div class="about slideUp">
+                <p><b>Hafsat.....</b> </p>
+                <p>I want to thank you for being by my side day and night. You have been a light that shines beautiful in my life.  </p>
+                <p><em>Thank you for being a friend,a supporter and above all a sister.</em></p>
+                <p>You are a sole pillar to my happiness,and my achivements.You turn ordinary moments into magic because you are extraordinary.Your endless compasssion and ability to make me laugh even on my worst days are gifts I'll forever cherish.Your kindness,strenght and motivation light up my world in a way words cant express.</p>
+                <p><em>Your heart is full of love,kindness,support and generosity. </p>
+                <p>I'm gratefull to have you by my side and <b>I wish </b>you stay in my life forever.</p>
+                <p><b>لكن ان اللله صانع ما شاء</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><em>If beauty were to weave itself into human form, it would bloom as this face:</em></h2>
+            <div class="gallery zoomIn">
+                <img src="images/hill.jpg" alt="photo1"/>
+                <img src="images/mirror.jpg" alt="photo1"/>
+                <img src="images/matric.jpg" alt="photo1"/>
+                <img src="images/house.jpg" alt="photo1"/>
+                
+            </div>
+        </section>
+        <!--my message -->
+        <section>
+            <h2>YOU, IN BEAUTIFUL WORDS:</h2>
+            <div class="message slideUp">
+                <p>Radiant like dawns first light, illuminating paths unseen</p>
+                <p>Vibrant...colors of joy painted across life's canvas</p>
+                <p>Healing...balm for wounds,mending with tender care</p>
+                <p>Empowering...wings gifted to dreams longing to soar</p>
+                <p>Adventurous...-maps drawn with laughter on uncharted seas</p>
+                <p>Affectionate...whispers of wramth in the quietest hours </p>
+                <p>Humble...roots deep in soil of quite strenght</p>
+                <p>Visionary...eyes seeing horizons where others see ends</p>
+                <p>Empowered...flame igniting others' hidden fires within</p>
+                <p>Joyous...symphony of smiles that chases away gloom</p>
+                <p>Selfless...rivers giving without asking the sea</p>
+                <p>Inspiring...muse to the stars,calling forth light</p>
+                <p>Cherishing...treasures held close,memories like sacred gems</p>
+                <p><b>ETERNAL...BOND UNBREAKABLE,LIKE CONSTELLATIONS IN THE SKY</p>
+                
+                
+                <p><strong>HAPPY BIRTHDAY QUEEN.</strong></p>
+            </div>
+
+        </section>
+        <footer>FROM ADAM AHMAD MAIFADA WITH THE SUPPORT OF ABDULFATAH X LADODO</footer>
+    </body>
+</html>
